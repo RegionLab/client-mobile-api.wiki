@@ -2,9 +2,9 @@
 *URI*: /api/client/mobile/1.0/address/pickup-points
 
 h3. Заголовки
-//TODO
-|_.Name|_.Type|_.Required|_.Description|
-|id|number|true|Идентификатор, полученный при регистрации клиента|
+
+|_.Name|_.Description|
+|X-Hive-GPS-Position|Текущее местоположение клиента|
 |code|string|true|Код подтверждения|
 
 ----
@@ -20,3 +20,11 @@ h3. PickupPoint
 |address|object Address|mandatory|Адрес точки подбора|
 |pickupPointId|number|mandatory|Идентификатор точки подбора|
 |comment|string|mandatory|Комментарий, содержащий название точки подбора|
+
+h3. Address
+
+|_.Name|_.Type|_.Required|_.Description|
+|name|string|mandatory|Название адреса (если адреса нет - название точки подбора)|
+|components|array [[object AddressComponent|Адресные-объекты#object-addresscomponent]]|mandatory|Компоненты, на 9ом уровне название точки подбора|
+|types|[[object AddressTypes|Адресные-объекты#object-addresstypes]]|optional|Идентификатор типа адреса (только если есть адрес)|
+|position|[[object GpsPosition|Адресные-объекты#object-gpsposition]]|optional|Координаты точки подбора|
