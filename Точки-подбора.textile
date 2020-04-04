@@ -16,7 +16,7 @@ h2. Ответ
 h3. PickupPoint
 
 |_.Name|_.Type|_.Required|_.Description|
-|address|object Address|mandatory|Адрес точки подбора|
+|address|[[object Address|Адресные-объекты#object-address]]|mandatory|Адрес точки подбора|
 |pickupPointId|number|mandatory|Идентификатор точки подбора|
 |comment|string|mandatory|Комментарий, содержащий название точки подбора|
 
