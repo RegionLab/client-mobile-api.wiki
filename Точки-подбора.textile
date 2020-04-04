@@ -5,7 +5,6 @@ h3. Заголовки
 
 |_.Name|_.Description|
 |X-Hive-GPS-Position|Текущее местоположение клиента|
-|code|string|true|Код подтверждения|
 
 ----
 
