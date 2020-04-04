@@ -26,4 +26,4 @@ h3. Address
 |name|string|mandatory|Название адреса (если адреса нет - название точки подбора)|
 |components|array [[object AddressComponent|Адресные-объекты#object-addresscomponent]]|mandatory|Компоненты, на 9ом уровне название точки подбора|
 |types|[[object AddressTypes|Адресные-объекты#object-addresstypes]]|optional|Идентификатор типа адреса (только если есть адрес)|
-|position|[[object GpsPosition|Адресные-объекты#object-gpsposition]]|optional|Координаты точки подбора|
+|position|[[object GpsPosition|Адресные-объекты#object-gpsposition]]|mandatory|Координаты точки подбора|
