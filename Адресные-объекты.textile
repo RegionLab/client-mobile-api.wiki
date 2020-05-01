@@ -4,6 +4,7 @@ h2. object ClientAddress
 |entrance|string|optional|Подъезд|
 |flat|string|optional|Квартира|
 |comment|string|optional|Комментарий|
+|pickupPointId|number|optional|Ссылка на точку подбора пассажира|
 
 h2. object Address
 
