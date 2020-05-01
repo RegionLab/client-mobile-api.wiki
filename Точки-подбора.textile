@@ -11,19 +11,4 @@ h3. Заголовки
 h2. Ответ
 
 *Content-Type*: application/json; charset=utf-8
-*Body*: array object PickupPoint
-
-h3. PickupPoint
-
-|_.Name|_.Type|_.Required|_.Description|
-|address|[[object Address|Адресные-объекты#object-address]]|mandatory|Адрес точки подбора|
-|pickupPointId|number|mandatory|Идентификатор точки подбора|
-|comment|string|mandatory|Комментарий, содержащий название точки подбора|
-
-h3. Address
-
-|_.Name|_.Type|_.Required|_.Description|
-|name|string|mandatory|Название адреса (если адреса нет - название точки подбора)|
-|components|array [[object AddressComponent|Адресные-объекты#object-addresscomponent]]|mandatory|Компоненты адреса (если адреса нет - на 9ом уровне название точки подбора|
-|types|[[object AddressTypes|Адресные-объекты#object-addresstypes]]|optional|Идентификатор типа адреса (только если есть адрес)|
-|position|[[object GpsPosition|Адресные-объекты#object-gpsposition]]|mandatory|Координаты точки подбора|
+*Body*: array [[object ClientAddress|Адресные-объекты#object-clientaddress]]
