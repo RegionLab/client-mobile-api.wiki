@@ -15,3 +15,4 @@ h2. string NotificationKind
 |order-bonus-deposit|Бонусы начислены|
 |order-bonus-withdrawal|Бонусы списаны|
 |order-cancelled|Заказ отменен|
+|order-payed-waiting|Начался период платного ожидания|
