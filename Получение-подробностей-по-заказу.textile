@@ -34,6 +34,7 @@ h3. OrderInfo
 |costChangeAllowed|boolean|true|Разрешено ли изменение стоимости заказа|
 |costChangeStep|number|false|Шаг изменения стоимости (связан с costChangeAllowed)|
 |isComing|boolean|false|Уведомил ли клиент о том, что выходит|
+|paidWaitingStartsAt|string [[LocalDateTime|Форматы-даты-и-времени#localdatetime]]|Время начала платного ожидания. Указывается для заказов в статусе - 3 (водитель ожидает клиента)|
 
 Статусы:
 1 - Создан
