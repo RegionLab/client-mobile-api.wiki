@@ -13,7 +13,7 @@ h2. Запрос
 
 h2. Ответ
 
-|*Тело* (JSON)|ChatConnection|
+|*Тело* (JSON)|object ChatConnection|
 
 h3. object ChatConnection
 
