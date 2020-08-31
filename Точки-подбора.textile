@@ -1,10 +1,12 @@
 *Метод*: GET
-*URI*: /api/client/mobile/1.0/address/pickup-points
+*URI*: /api/client/mobile/2.0/address/pickup-points
 
 h3. Заголовки
 
 |_.Name|_.Description|
 |X-Hive-GPS-Position|Текущее местоположение клиента|
+
+h3. Тело запроса
 
 ----
 
