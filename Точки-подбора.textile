@@ -8,6 +8,11 @@ h3. Заголовки
 
 h3. Тело запроса
 
+h4. object Params
+
+|leftTop|object GpsPosition|mandatory|Координата левого верхнего угла площади для поиска точек|
+|rightBottom|object GpsPosition|mandatory|Координата правого нижнего угла площади для поиска точек|
+
 ----
 
 h2. Ответ
