@@ -21,3 +21,7 @@ h2. Ответ
 
 *Content-Type*: application/json; charset=utf-8
 *Body*: array [[object ClientAddress|Адресные-объекты#object-clientaddress]]
+
+h2. Ошибки
+
+В случае если сервис точек подбора недоступен будет возвращена локализованая ошибка с кодом `70000`
