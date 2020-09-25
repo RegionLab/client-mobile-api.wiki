@@ -9,7 +9,6 @@ h2. Запрос
 *Content-Type*: application/json; charset=utf-8
 *Body*: object Params
 
-
 h3. object Params
 
 |value|string|mandatory|Значение промокода|
