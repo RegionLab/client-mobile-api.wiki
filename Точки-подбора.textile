@@ -26,6 +26,7 @@ h3. object ResultItem
 
 |point|[[object ClientAddress|Адресные-объекты#object-clientaddress]]|mandatory|Точка подбора|
 |discount|object PointDiscount|optional|Скидка по месту подачи|
+|description|string|optional|Описание точки подбора|
 
 h3. object PointDiscount
 
