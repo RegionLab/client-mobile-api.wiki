@@ -20,7 +20,17 @@ h3. Параметры запроса
 h2. Ответ
 
 *Content-Type*: application/json; charset=utf-8
-*Body*: array [[object ClientAddress|Адресные-объекты#object-clientaddress]]
+*Body*: array ResultItem
+
+h3. object ResultItem
+
+|point|[[object ClientAddress|Адресные-объекты#object-clientaddress]]|mandatory|Точка подбора|
+|discount|object PointDiscount|optional|Скидка по месту подачи|
+
+h3. object PointDiscount
+
+|amount|number|mandatory|Размер скидки по месту подачи|
+|color|string|optional|Цвет скидки по месту подачи|
 
 h2. Ошибки
 
