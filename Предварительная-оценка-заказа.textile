@@ -42,4 +42,4 @@ h3. object Estimation
 |cost|object [[Cost|Объект-стоимости-заказа#cost]]|mandatory|Стоимость|
 |submissionTime|number|optional|Предполагаемое минимальное время подачи машины (в секундах)|
 |estimationToken|string|optional|Токен оценки заказа (используется в создании заказа), присутствует если пользователь авторизован|
-|tokenDuration|number|mandatory|Время действия токена в секундах|
+|tokenTTL|number|mandatory|Время действия токена в секундах|
