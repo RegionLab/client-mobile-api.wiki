@@ -41,8 +41,4 @@ h3. object Estimation
 |tariff|number|mandatory|ID тарифа, по которому производилась оценка стоимости|
 |cost|object [[Cost|Объект-стоимости-заказа#cost]]|mandatory|Стоимость|
 |submissionTime|number|optional|Предполагаемое минимальное время подачи машины (в секундах)|
-|estimationToken|string EstimationToken|optional|Токен оценки заказа (используется в создании заказа)|
-
-h3. string EstimationToken
-
-Здесь будет описание токена, если надо
+|estimationToken|string|optional|Токен оценки заказа (используется в создании заказа)|
