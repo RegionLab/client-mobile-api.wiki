@@ -6,7 +6,6 @@ h3. Cost
 |modifier|object CostModifier|optional|Модификатор стоимости|
 |fixed|number|optional|Зафиксированная стоимость|
 |details|array object CostItem|optional|Детали|
-|costModifierToken|string CostModifierToken|optional|Токе времени жизни модификатора стоимости|
 
 h3. string CostType
 
