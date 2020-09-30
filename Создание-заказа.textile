@@ -5,7 +5,7 @@
 h2. Запрос
 
 *Метод*: POST
-*URI*: /api/client/mobile/4.1/orders
+*URI*: /api/client/mobile/4.2/orders
 *Content-Type*: application/json; charset=utf-8
 *Body*: object Params
 
@@ -22,6 +22,7 @@ h3. object Params
 |disableSms|boolean|optional|Отключить СМС оповещение|
 |disableVoice|boolean|optional|Отключить голосовое оповещение|
 |enablePushUpdates|boolean|optional|Получать обновления состояния заказа через Push|
+|costModifierToken|string|optional|Токен времени жизни модификатора стоимости, полученный ранее в предварительной оценке|
 
 h3. object Time
 
