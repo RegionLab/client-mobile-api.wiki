@@ -35,7 +35,6 @@ h3. object Estimations
 |estimations|array Estimation|mandatory|Список предварительных оценок стоимости по заказу|
 |path|object GeoJSON::LineString|optional|Предполагаемый подробный маршрут поездки|
 |distance|number|optional|Расстояние в метрах|
-|tokenTTL|number|mandatory|Время действия токена в секундах|
 
 h3. object Estimation
 
@@ -43,3 +42,4 @@ h3. object Estimation
 |cost|object [[Cost|Объект-стоимости-заказа#cost]]|mandatory|Стоимость|
 |submissionTime|number|optional|Предполагаемое минимальное время подачи машины (в секундах)|
 |estimationToken|string|optional|Токен оценки заказа (используется в создании заказа), присутствует если пользователь авторизован и это не предзаказ|
+|tokenTTL|number|optional|Время действия токена в секундах|
