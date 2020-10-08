@@ -1,5 +1,5 @@
 *Метод*: PUT
-*URI*: /api/client/mobile/1.0/orders/{id}/position
+*URI*: /api/client/mobile/1.0/orders/{id}/position, где {id} – идентификатор заказа.
 
 h3. Заголовки
 
