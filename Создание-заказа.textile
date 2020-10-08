@@ -22,7 +22,7 @@ h3. object Params
 |disableSms|boolean|optional|Отключить СМС оповещение|
 |disableVoice|boolean|optional|Отключить голосовое оповещение|
 |enablePushUpdates|boolean|optional|Получать обновления состояния заказа через Push|
-|costModifierToken|string|optional|Токен времени жизни модификатора стоимости, полученный ранее в предварительной оценке|
+|estimationToken|string|optional|Токен времени жизни модификатора стоимости, полученный ранее в предварительной оценке|
 
 h3. object Time
 
