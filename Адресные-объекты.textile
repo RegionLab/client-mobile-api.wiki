@@ -41,6 +41,12 @@ h2. number AddressLevel
 |8|Дом|
 |9|Алиас|
 
+
+h2. object HitchhikeAdress
+
+|id|number|mandatory|id адреса|
+|name|string|mandatory|Полное название адреса|
+
 ----
 
 h2. Пример
