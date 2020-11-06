@@ -18,13 +18,4 @@ h3. Параметры
 h2. Ответ
 
 |*Content-Type*|application/json; charset=utf-8|
-|*Body*|object ClientTicket|
-
-h2. object ClientTicket
-
-|id|number|mandatory|id заявки|
-|origin|string|mandatory|Название пункта отправления|
-|destination|string|mandatory|Название пункта назначения|
-|desiredDateTime|string [[LocalDateTime|Форматы-даты-и-времени#localdatetime]]|mandatory|Время отправления|
-|cost|number|mandatory|Цена поездки|
-|comment|string|optional|Комментарий; максимум 500 символов|
+|*Body*|Пустой|
