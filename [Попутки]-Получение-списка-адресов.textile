@@ -1,9 +1,11 @@
 h2. Запрос
 
 |Method|GET|
-|Путь|/api/client/mobile/1.0/hitchhike/addresses|
+|Путь|/api/client/mobile/1.0/hitchhike/addresses/?pattern=om, где pattern поиск по списку городов|
 
 h2. Ответ
 
 |Content-type|application/json; charset=utf-8|
 |Body|array [[object HitchhikeAddress|Адресные-объекты#object-hitchhikeadress]]|
+
+При наличии заголовка X-Hive-GPS-Position в запросе результат будет отсортирован по удалению от клиента.
