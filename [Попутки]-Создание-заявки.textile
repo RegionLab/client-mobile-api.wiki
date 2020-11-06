@@ -9,7 +9,7 @@ h3. Параметры
 |origin|string|mandatory|Название пункта отправления|
 |destinationId|number|mandatory|id пункта назначения|
 |destination|string|mandatory|Название пункта назначения|
-|desiredDateTime|string |mandatory|Время отправления; в поле value должна быть строка [[LocalDateTime|Форматы-даты-и-времени#localdatetime]]|
+|desiredDateTime|string [[LocalDateTime|Форматы-даты-и-времени#localdatetime]]|mandatory|Время отправления|
 |cost|number|mandatory|Цена поездки|
 |comment|string|optional|Комментарий; максимум 500 символов|
 
@@ -25,6 +25,6 @@ h2. object ClientTicket
 |id|number|mandatory|id заявки|
 |origin|string|mandatory|Название пункта отправления|
 |destination|string|mandatory|Название пункта назначения|
-|desiredDateTime|string |mandatory|Время отправления; строка [[LocalDateTime|Форматы-даты-и-времени#localdatetime]]|
+|desiredDateTime|string [[LocalDateTime|Форматы-даты-и-времени#localdatetime]]|mandatory|Время отправления|
 |cost|number|mandatory|Цена поездки|
 |comment|string|optional|Комментарий; максимум 500 символов|
