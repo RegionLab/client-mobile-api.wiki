@@ -1,7 +1,11 @@
 h2. Запрос
 
 |Method|GET|
-|Путь|/api/client/mobile/1.0/hitchhike/addresses/?pattern=om, где pattern поиск по списку городов|
+|Путь|/api/client/mobile/1.0/hitchhike/addresses|
+
+h3. Параметры
+
+|pattern|string|mandatory|поиск по списку городов|
 
 h2. Ответ
 
