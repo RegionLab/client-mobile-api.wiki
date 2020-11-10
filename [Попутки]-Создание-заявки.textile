@@ -1,7 +1,7 @@
 h2. Запрос
 
 |*Метод*|POST|
-|*Путь*|/api/client/mobile/1.0/hitchhike/client-tickets|
+|*Путь*|/api/client/mobile/1.0/hitchhike/tickets|
 
 h3. Параметры
 
