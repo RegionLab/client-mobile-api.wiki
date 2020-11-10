@@ -6,7 +6,7 @@ h2. Запрос
 h2. Ответ
 
 |Content-type|application/json; charset=utf-8|
-|Body|array [[object ClientTicketHistory|Адресные-объекты#object-hitchhikeadress]]|
+|Body|array [[object ClientTicketHistory|[Попутки]-Получение-списка-завершенных-заявок#object-clienttickethistory]]|
 
 
 h2. object ClientTicketHistory
