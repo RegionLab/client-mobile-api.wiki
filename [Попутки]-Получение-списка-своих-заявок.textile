@@ -11,7 +11,9 @@ h2. Ответ
 h2. object ClientTicket
 
 |id|number|mandatory|id заявки|
+|originId|number|mandatory|id пункта отправления|
 |origin|string|mandatory|Название пункта отправления|
+|destinationId|number|mandatory|id пункта назначения|
 |destination|string|mandatory|Название пункта назначения|
 |desiredDateTime|string [[LocalDateTime|Форматы-даты-и-времени#localdatetime]]|mandatory|Время отправления|
 |cost|number|mandatory|Цена поездки|
