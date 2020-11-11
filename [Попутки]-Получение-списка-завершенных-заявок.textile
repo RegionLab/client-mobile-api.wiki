@@ -10,10 +10,12 @@ h2. Запрос
 h2. Ответ
 
 |Content-type|application/json; charset=utf-8|
-|Body|array [[object ClientTicketHistory|[Попутки]-Получение-списка-завершенных-заявок#object-clienttickethistory]]|
-
+|Body|object ClientTicketHistory|
 
 h2. object ClientTicketHistory
+|history|array [[object ClientTicketHistoryItem|[Попутки]-Получение-списка-завершенных-заявок#object-clienttickethistoryitem]]|mandatory|Список элементов истории|
+
+h2. object ClientTicketHistoryItem
 
 |originId|number|mandatory|id пункта отправления|
 |origin|string|mandatory|Название пункта отправления|
