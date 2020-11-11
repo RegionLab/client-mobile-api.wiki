@@ -11,6 +11,7 @@ h2. Ответ
 
 h2. object ClientTicketHistory
 
+|id|number|mandatory|id заявки|
 |originId|number|mandatory|id пункта отправления|
 |origin|string|mandatory|Название пункта отправления|
 |destinationId|number|mandatory|id пункта назначения|
@@ -18,6 +19,5 @@ h2. object ClientTicketHistory
 |desiredDateTime|string [[LocalDateTime|Форматы-даты-и-времени#localdatetime]]|mandatory|Время отправления|
 |cost|number|mandatory|Цена поездки|
 |comment|string|optional|Комментарий; максимум 500 символов|
-|phone|string|mandatory|Номер телефона|
 |closedDateTime|string [[LocalDateTime|Форматы-даты-и-времени#localdatetime]]|mandatory|Дата создания заявки|
 
