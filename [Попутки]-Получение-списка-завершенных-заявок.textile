@@ -19,5 +19,5 @@ h2. object ClientTicketHistory
 |cost|number|mandatory|Цена поездки|
 |comment|string|optional|Комментарий; максимум 500 символов|
 |phone|string|mandatory|Номер телефона|
-|createdDateTime|string [[LocalDateTime|Форматы-даты-и-времени#localdatetime]]|mandatory|Дата создания заявки|
+|closedDateTime|string [[LocalDateTime|Форматы-даты-и-времени#localdatetime]]|mandatory|Дата создания заявки|
 
