@@ -1,7 +1,7 @@
 h2. Запрос
 
 |*Метод*|PUT|
-|*Путь*|/api/client/mobile/1.0/hitchhike/tickets|
+|*Путь*|/api/client/mobile/1.0/hitchhike/tickets/{id}, где {id} – идентификатор заказа.|
 
 h3. Параметры
 
