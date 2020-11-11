@@ -13,6 +13,7 @@ h2. Ответ
 |Body|object ClientTicketHistory|
 
 h2. object ClientTicketHistory
+
 |history|array [[object ClientTicketHistoryItem|[Попутки]-Получение-списка-завершенных-заявок#object-clienttickethistoryitem]]|mandatory|Список элементов истории|
 
 h2. object ClientTicketHistoryItem
