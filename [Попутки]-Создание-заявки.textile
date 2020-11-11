@@ -2,8 +2,10 @@ h2. Запрос
 
 |*Метод*|POST|
 |*Путь*|/api/client/mobile/1.0/hitchhike/tickets|
+|*Content-Type*|application/json; charset=utf-8|
+|*Body*|object Params|
 
-h3. Параметры
+h3. object Params
 
 |originId|number|mandatory|id пункта отправления|
 |origin|string|mandatory|Название пункта отправления|
