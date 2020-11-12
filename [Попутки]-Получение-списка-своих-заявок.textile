@@ -10,11 +10,7 @@ h2. Запрос
 h2. Ответ
 
 |*Content-Type*|application/json; charset=utf-8|
-|*Body*|object ClientTickets|
-
-h2. object ClientTickets
-
-|tickets|array object ClientTicket|mandatory|Список заявок|
+|*Body*|array object ClientTicket|
 
 h2. object ClientTicket
 
