@@ -9,7 +9,7 @@ h2. Запрос
 
 h3. Параметры
 
-|offset|number|optional|максимальный идентификатор полученных ранее записей, default = 0|
+|offset|number|optional|минимальный идентификатор полученных ранее записей, default = null|
 |limit|number|optional|cколько записей взять, max = 30, default = 10|
 
 h2. Ответ
