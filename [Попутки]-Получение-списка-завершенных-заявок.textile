@@ -7,6 +7,11 @@ h2. Запрос
 |Method|GET|
 |Путь|/api/client/mobile/1.0/hitchhike/tickets/history|
 
+h3. Параметры
+
+|offset|number|optional|максимальный идентификатор полученных ранее записей, default = 0|
+|limit|number|optional|cколько записей взять, max = 30, default = 10|
+
 h2. Ответ
 
 |Content-type|application/json; charset=utf-8|
