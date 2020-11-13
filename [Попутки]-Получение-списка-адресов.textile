@@ -5,9 +5,9 @@ h2. Запрос
 
 h3. Параметры
 
-|pattern|string|optional|поиск по списку городов, поиск начинается после того, как введут 3 символа, пока не ввели 3 символа будет поиск по X-Hive-GPS-Position|
+|pattern|string|optional|поиск по списку городов, поиск начинается после того, как введут 3 символа, если pattern содержит меньше 3 символов то будет приходить ошибка 500, если pattern не отправлять, то будет поиск по X-Hive-GPS-Position|
 |offset|number|optional|cколько записей пропустить с начала, default = 0|
-|limit|number|mandatory|cколько записей взять, max = 30|
+|limit|number|optional|cколько записей взять, max = 30, default = 15|
 
 h2. Ответ
 
