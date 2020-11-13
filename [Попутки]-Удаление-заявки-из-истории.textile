@@ -5,7 +5,7 @@
 h2. Запрос
 
 |*Метод*|DELETE|
-|*Путь*|/api/client/mobile/1.0/hitchhike/tickets/{id}/history, где {id} – идентификатор заказа.|
+|*Путь*|/api/client/mobile/1.0/hitchhike/tickets/history/{id}, где {id} – идентификатор заказа.|
 
 h2. Ответ
 
