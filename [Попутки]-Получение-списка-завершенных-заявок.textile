@@ -20,6 +20,8 @@ h2. Ответ
 
 h2. object ClientTicketHistoryItem
 
+|id|number|mandatory|id по списку истории (для скролла)|
+|ticketId|number|mandatory|id заявки (для архивирования)|
 |originId|number|mandatory|id пункта отправления|
 |origin|string|mandatory|Название пункта отправления|
 |destinationId|number|mandatory|id пункта назначения|
