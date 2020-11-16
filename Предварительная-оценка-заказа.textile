@@ -12,6 +12,8 @@ h3. object Params
 |options|array number|mandatory|Выбранные опции тарифа|
 |route|array [[object GpsPosition|Адресные-объекты#object-gpsposition]]|mandatory|Точки маршрута|
 |time|object Time|optional|Время заказа (отсутствует, если на текущее)|
+|pickupPointId|number|optional|ID точки подбора|
+
 
 h3. object Time
 
