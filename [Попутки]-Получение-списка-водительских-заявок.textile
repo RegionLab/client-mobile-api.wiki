@@ -1,7 +1,7 @@
 h2. Запрос
 
 |Method|GET|
-|Путь|/api/client/mobile/1.0/hitchhike/drivers
+|Путь|/api/client/mobile/1.0/hitchhike/drivers|
 
 h3. Параметры
 
