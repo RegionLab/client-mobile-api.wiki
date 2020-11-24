@@ -22,7 +22,7 @@ h2. object DriverTicket
 
 h3. object DriverInfo
 
-|id|number|mandatory|id водительской заявки|
+|id|number|mandatory|id водителя|
 |firstName|string|mandatory|Имя водителя|
 |middleName|string|optional|Отчество водителя|
 |lastName|string|mandatory|Фамилия водителя|
