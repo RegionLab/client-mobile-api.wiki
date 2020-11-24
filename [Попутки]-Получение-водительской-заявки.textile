@@ -1,12 +1,16 @@
 h2. Запрос
 
 |Method|GET|
-|Путь|/api/client/mobile/1.0/hitchhike/drivers/{driverId}/tickets/{ticketId}|
+|Путь|/api/client/mobile/1.0/hitchhike/tickets/available/{ticketId}?driverId={driverId}|
 
 h2. Ответ
 
 |Content-type|application/json; charset=utf-8|
 |Body|array object DriverTicket|
+
+h2. URI параметры
+
+|driverId|number|mandatory|id водителя|
 
 h2. object DriverTicket
 
