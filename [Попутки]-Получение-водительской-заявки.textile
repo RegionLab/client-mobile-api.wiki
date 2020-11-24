@@ -1,16 +1,7 @@
 h2. Запрос
 
 |Method|GET|
-|Путь|/api/client/mobile/1.0/hitchhike/drivers|
-
-h3. Параметры
-
-|offset|number|optional|Отступ по списку выборки, default = 0|
-|limit|number|optional|Сколько записей взять, max = 30, default = 10|
-|originId|number|optional|ID адреса отправки (для фильтрации)|
-|destinationId|number|optional|ID адреса назначения (для фильтрации)|
-|desiredDateTime|string [[LocalDateTime|Форматы-даты-и-времени#localdatetime]]|optional|Время выезда (для фильтрации)|
-
+|Путь|/api/client/mobile/1.0/hitchhike/drivers/{ticketId}|
 
 h2. Ответ
 
