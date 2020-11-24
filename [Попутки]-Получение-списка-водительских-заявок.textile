@@ -1,12 +1,12 @@
 h2. Запрос
 
 |Method|GET|
-|Путь|/api/client/mobile/1.0/hitchhike/tickets/history|
+|Путь|/api/client/mobile/1.0/hitchhike/drivers
 
 h3. Параметры
 
-|offset|number|optional|минимальный идентификатор полученных ранее записей, default = null|
-|limit|number|optional|cколько записей взять, max = 30, default = 10|
+|offset|number|optional|Минимальный идентификатор полученных ранее записей, default = null|
+|limit|number|optional|Сколько записей взять, max = 30, default = 10|
 
 h2. Ответ
 
