@@ -11,18 +11,19 @@ h3. Параметры
 h2. Ответ
 
 |Content-type|application/json; charset=utf-8|
-|Body|array [[object ClientTicketHistoryItem|[Попутки]-Получение-списка-завершенных-заявок#object-clienttickethistoryitem]]|
+|Body|array object DriverTicket|
 
+h2. object DriverTicket
 
-h2. object ClientTicketHistoryItem
-
-|id|number|mandatory|id по списку истории (для скролла)|
-|ticketId|number|mandatory|id заявки (для архивирования)|
-|originId|number|mandatory|id пункта отправления|
+|id|number|mandatory|id водительской заявки|
 |origin|string|mandatory|Название пункта отправления|
-|destinationId|number|mandatory|id пункта назначения|
 |destination|string|mandatory|Название пункта назначения|
 |desiredDateTime|string [[LocalDateTime|Форматы-даты-и-времени#localdatetime]]|mandatory|Время отправления|
 |cost|number|mandatory|Цена поездки|
 |comment|string|optional|Комментарий; максимум 500 символов|
+|carInfo|object CarInfo|mandatory|Информация об автомобиле|
 
+h3. object CarInfo
+
+|brand|string|mandatory|Бренд автомобиля|
+|model|string|mandatory|Модель автомобиля|
