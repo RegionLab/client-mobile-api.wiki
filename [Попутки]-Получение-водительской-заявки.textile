@@ -1,7 +1,7 @@
 h2. Запрос
 
 |Method|GET|
-|Путь|/api/client/mobile/1.0/hitchhike/drivers/{ticketId}|
+|Путь|/api/client/mobile/1.0/hitchhike/drivers/{driverId}/tickets/{ticketId}|
 
 h2. Ответ
 
@@ -11,12 +11,22 @@ h2. Ответ
 h2. object DriverTicket
 
 |id|number|mandatory|id водительской заявки|
+|driver|object DriverInfo|mandatory|Информация по водителю|
 |origin|string|mandatory|Название пункта отправления|
 |destination|string|mandatory|Название пункта назначения|
 |desiredDateTime|string [[LocalDateTime|Форматы-даты-и-времени#localdatetime]]|mandatory|Время отправления|
 |cost|number|mandatory|Цена поездки|
 |comment|string|optional|Комментарий; максимум 500 символов|
 |carInfo|object CarInfo|mandatory|Информация об автомобиле|
+|phone|string|mandatory|Телефон водителя|
+
+h3. object DriverInfo
+
+|id|number|mandatory|id водительской заявки|
+|firstName|string|mandatory|Имя водителя|
+|middleName|string|optional|Отчество водителя|
+|lastName|string|mandatory|Фамилия водителя|
+|phone|string|mandatory|Телефон водителя|
 
 h3. object CarInfo
 
