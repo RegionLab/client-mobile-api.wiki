@@ -20,6 +20,7 @@ h2. Ответ
 h2. object DriverTicket
 
 |id|number|mandatory|id водительской заявки|
+|driverId|number|mandatory|id водителя|
 |origin|string|mandatory|Название пункта отправления|
 |destination|string|mandatory|Название пункта назначения|
 |desiredDateTime|string [[LocalDateTime|Форматы-даты-и-времени#localdatetime]]|mandatory|Время отправления|
