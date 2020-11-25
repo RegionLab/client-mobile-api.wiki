@@ -6,7 +6,7 @@ h2. Запрос
 h2. Ответ
 
 |Content-type|application/json; charset=utf-8|
-|Body|array object DriverTicket|
+|Body|object DriverTicket|
 
 h2. URI параметры
 
