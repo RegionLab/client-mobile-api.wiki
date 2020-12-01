@@ -15,9 +15,9 @@ h3. Параметры
 h2. Ответ
 
 |Content-type|application/json; charset=utf-8|
-|Body|array object DriverTicket|
+|Body|array object DriverShortTicket|
 
-h2. object DriverTicket
+h2. object DriverShortTicket
 
 |id|number|mandatory|id водительской заявки|
 |driverId|number|mandatory|id водителя|
