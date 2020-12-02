@@ -24,4 +24,8 @@ h3. object Params
 h2. Ответ
 
 |*Content-Type*|application/json; charset=utf-8|
-|*Body*|Пустой|
+|*Body*|object Result|
+
+h3. object Result
+
+|id|number|mandatory|id созданной заявки|
