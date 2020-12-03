@@ -1,7 +1,7 @@
 ||||
 |-|-|-|
 |`kind`|`string NotificationKind`|Тип уведомления|
-|`orderId`|`number`|Идентификатор заказа (для всех `kind`, кроме `chat-join-request`)|
+|`orderId`|`string `|Идентификатор заказа|
 |`location`|`string`|Ссылка на подключение к чату (только для `kind` `chat-join-request`)|
 
 ### string NotificationKind
