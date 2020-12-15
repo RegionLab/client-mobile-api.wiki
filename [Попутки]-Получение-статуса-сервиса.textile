@@ -1,38 +1,13 @@
-Для выполнения данного запроса, пользователь должен быть [[авторизован|HMAC-авторизация]].
-
-----
-
 h2. Запрос
 
 |Method|GET|
-|Путь|/api/client/mobile/1.0/hitchhike/tickets/available|
-
-h3. Параметры
-
-|offset|number|optional|Последний идентификатор полученных ранее записей, default = null|
-|limit|number|optional|Сколько записей взять, max = 30, default = 10|
-|originId|number|optional|ID адреса отправки (для фильтрации)|
-|destinationId|number|optional|ID адреса назначения (для фильтрации)|
-|desiredDateTime|string [[LocalDateTime|Форматы-даты-и-времени#localdatetime]]|optional|Время выезда (для фильтрации)|
-
+|Путь|/api/client/mobile/1.0/hitchhike/status|
 
 h2. Ответ
 
 |Content-type|application/json; charset=utf-8|
-|Body|array object DriverShortTicket|
+|Body|array object StatusResult|
 
-h2. object DriverShortTicket
+h2. object StatusResult
 
-|id|number|mandatory|id водительской заявки|
-|driverId|number|mandatory|id водителя|
-|origin|string|mandatory|Название пункта отправления|
-|destination|string|mandatory|Название пункта назначения|
-|desiredDateTime|string [[LocalDateTime|Форматы-даты-и-времени#localdatetime]]|mandatory|Время отправления|
-|cost|number|mandatory|Цена поездки|
-|comment|string|optional|Комментарий; максимум 500 символов|
-|carInfo|object CarInfo|mandatory|Информация об автомобиле|
-
-h3. object CarInfo
-
-|brand|string|mandatory|Бренд автомобиля|
-|model|string|mandatory|Модель автомобиля|
+|available|boolean|mandatory|Доступность сервиса|
