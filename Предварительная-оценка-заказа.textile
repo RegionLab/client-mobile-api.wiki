@@ -16,7 +16,7 @@ h3. object Params
 h3. object TariffWithOptions
 
 |tariffId|integer|mandatory|Идентификатор тарифа|
-|options|array number|optional|Выбранные опции тарифа|
+|options|array number|optional|Выбранные опции тарифа (null - для дефолтовых опций)|
 
 h3. object Time
 
