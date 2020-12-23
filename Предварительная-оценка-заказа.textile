@@ -1,19 +1,22 @@
 h2. Запрос
 
 *Метод*: POST
-*URI*: /api/client/mobile/3.3/estimate
+*URI*: /api/client/mobile/3.4/estimate
 *Content-Type*: application/json; charset=utf-8
 *Body*: object Params
 
 h3. object Params
 
 |paymentMethod|[[object PaymentMethod|Способы-оплаты#object-paymentmethod]]|mandatory|Способ оплаты|
-|tariffs|array number|mandatory|Массив тарифов (не более 4х за раз)|
-|options|array number|mandatory|Выбранные опции тарифа|
+|tariffs|array TariffWithOptions|mandatory|Массив тарифов вместе с опциями(не более 4х за раз)|
 |route|array [[object GpsPosition|Адресные-объекты#object-gpsposition]]|mandatory|Точки маршрута|
 |time|object Time|optional|Время заказа (отсутствует, если на текущее)|
 |pickupPointId|number|optional|ID точки подбора|
 
+h3. object TariffWithOptions
+
+|tariffId|integer|mandatory|Идентификатор тарифа|
+|options|array number|optional|Выбранные опции тарифа|
 
 h3. object Time
 
