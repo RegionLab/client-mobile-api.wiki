@@ -30,7 +30,6 @@ h2. object DriverTicket
 |cost|number|mandatory|Цена поездки|
 |comment|string|optional|Комментарий; максимум 500 символов|
 |carInfo|object CarInfo|mandatory|Информация об автомобиле|
-|phone|string|mandatory|Телефон водителя|
 
 h3. object DriverInfo
 
