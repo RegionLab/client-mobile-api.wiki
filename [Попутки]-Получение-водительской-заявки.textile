@@ -12,6 +12,10 @@ h2. Ответ
 |Content-type|application/json; charset=utf-8|
 |Body|object DriverTicket|
 
+h2. Переменные пути
+
+|ticketId|number|mandatory|id заявки водителя|
+
 h2. URI параметры
 
 |driverId|number|mandatory|id водителя|
