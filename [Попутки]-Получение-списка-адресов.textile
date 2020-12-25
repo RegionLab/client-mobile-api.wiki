@@ -3,6 +3,11 @@ h2. Запрос
 |Method|GET|
 |Путь|/api/client/mobile/1.0/hitchhike/addresses|
 
+h3. Заголовки
+
+|X-Hive-GPS-Position|string|mandatory|Позиция клиента|
+
+
 h3. Параметры
 
 |pattern|string|optional|поиск по списку городов, поиск начинается после того, как введут 3 символа, если pattern содержит меньше 3 символов то будет приходить ошибка 500, если pattern не отправлять, то будет поиск по X-Hive-GPS-Position|
@@ -13,5 +18,3 @@ h2. Ответ
 
 |Content-type|application/json; charset=utf-8|
 |Body|array [[object HitchhikeAddress|Адресные-объекты#object-hitchhikeadress]]|
-
-*Обязательный заголовок: X-Hive-GPS-Position* в запросе результат будет отсортирован по удалению от клиента.
