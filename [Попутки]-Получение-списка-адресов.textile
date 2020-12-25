@@ -14,4 +14,4 @@ h2. Ответ
 |Content-type|application/json; charset=utf-8|
 |Body|array [[object HitchhikeAddress|Адресные-объекты#object-hitchhikeadress]]|
 
-При наличии заголовка X-Hive-GPS-Position в запросе результат будет отсортирован по удалению от клиента.
+*Обязательный заголовок: X-Hive-GPS-Position* в запросе результат будет отсортирован по удалению от клиента.
