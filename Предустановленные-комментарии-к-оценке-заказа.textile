@@ -8,11 +8,10 @@ h2. Запрос
 |Путь|/api/client/mobile/1.0/feedback/suggestions|
 
 *Content-Type*: application/json; charset=utf-8
-*Body*: object Params
 
-h3. object Params
+h3. Параметры
 
-|rate|number|optional|Оценка по заказу (1-5)|
+|rate|number|optional|Оценка, для которой необходимо узнать предустановленные комментарии и вопрос. Без параметра придёт для всех оценок|
 
 h2. Ответ
 
