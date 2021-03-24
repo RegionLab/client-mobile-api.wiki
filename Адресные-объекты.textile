@@ -45,7 +45,8 @@ h2. number AddressLevel
 h2. object HitchhikeAdress
 
 |id|number|mandatory|id адреса|
-|name|string|mandatory|Полное название адреса|
+|name|string|mandatory|Название города|
+|parentName|string|optional|Название области|
 
 ----
 
