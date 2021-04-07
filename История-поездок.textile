@@ -5,13 +5,13 @@
 h2. Запрос
 
 *Метод*: GET
-*URI*: /api/client/mobile/2.1/history
+*URI*: /api/client/mobile/2.2/history
 
 h3. Параметры GET запроса
 
 |_.Name|_.Type|_.Required|_.Description|
-|offset|number|false|Смещение в истории (количество поездок), если не указано - 0|
-|length|number|false|Максимальный размер ответа (количества поездок), это положительное число не может быть больше 16. Если не указано - 8|
+|offsetId|number|false|Смещение в истории (относительно предыдущего по порядку заказа). Не нужно указывать, если необходимо получить первые n элементов|
+|count|number|true|Положительное количество заказов|
 
 ----
 
@@ -26,11 +26,8 @@ h3. ShortOrderInfo
 
 |_.Name|_.Type|_.Required|_.Description|
 |id|number|true|Идентификатор заказа|
-|state|number OrderState|true|Статус заказа|
-|route|array [[object Address|Адресные-объекты#object-address]]|true|Маршрут заказа|
-|time|string [[LocalDateTime|Форматы-даты-и-времени#localdatetime]]|false|Время завершения заказа|
-
-h3. OrderState
-
-@5@ - успешно завершен
-@6@ - отменен
+|isCompleted|boolean|true|Был ли завершён заказ|
+|submissionAddress|[[object Address|Адресные-объекты#object-address]]|true|Адрес, с которого было совершено отправление|
+|destinationAddress|[[object Address|Адресные-объекты#object-address]]|true|Адрес, где был завершён заказ|
+|stars|number|false|Оценка заказа, если заказ был оценён клиентом|
+|cost|number|false|Стоимость заказа, если заказ был завершён|
