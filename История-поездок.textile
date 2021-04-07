@@ -28,6 +28,6 @@ h3. ShortOrderInfo
 |id|number|true|Идентификатор заказа|
 |isCompleted|boolean|true|Был ли завершён заказ|
 |submissionAddress|[[object Address|Адресные-объекты#object-address]]|true|Адрес, с которого было совершено отправление|
-|destinationAddress|[[object Address|Адресные-объекты#object-address]]|true|Адрес, где был завершён заказ|
+|destinationAddress|[[object Address|Адресные-объекты#object-address]]|false|Адрес, где был завершён заказ|
 |stars|number|false|Оценка заказа, если заказ был оценён клиентом|
 |cost|number|false|Стоимость заказа, если заказ был завершён|
