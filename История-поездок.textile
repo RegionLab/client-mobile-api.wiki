@@ -10,7 +10,7 @@ h2. Запрос
 h3. Параметры GET запроса
 
 |_.Name|_.Type|_.Required|_.Description|
-|offsetId|number|false|Смещение в истории (относительно предыдущего по порядку заказа). Не нужно указывать, если необходимо получить первые n элементов|
+|offsetId|string "LocalDateTime":https://github.com/HIVETAXI/client-mobile-api/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D1%8B-%D0%B4%D0%B0%D1%82%D1%8B-%D0%B8-%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8#localdatetime|false|Смещение в истории (относительно предыдущего по порядку заказа). Не нужно указывать, если необходимо получить первые n элементов|
 |count|number|true|Положительное количество заказов|
 
 ----
@@ -27,6 +27,7 @@ h3. ShortOrderInfo
 |_.Name|_.Type|_.Required|_.Description|
 |id|number|true|Идентификатор заказа|
 |isCompleted|boolean|true|Был ли завершён заказ|
+|finishedDt|string "LocalDateTime":https://github.com/HIVETAXI/client-mobile-api/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D1%8B-%D0%B4%D0%B0%D1%82%D1%8B-%D0%B8-%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8#localdatetime|true|Дата завершения заказа|
 |submissionAddress|string|true|Адрес, с которого было совершено отправление|
 |destinationAddress|string|false|Адрес, где был завершён заказ|
 |stars|number|false|Оценка заказа, если заказ был оценён клиентом|
