@@ -5,7 +5,7 @@
 h2. Запрос
 
 *Метод*: DELETE
-*URI*: /api/client/mobile/1.0/order/delete/{order_id}
+*URI*: /api/client/mobile/1.0/history/delete/{order_id}
 
 h3. Параметры DELETE запроса
 
