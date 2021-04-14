@@ -18,11 +18,11 @@ h3. Параметры GET запроса
 h2. Ответ
 
 *Content-Type*: application/json; charset=utf-8
-*Body*: Массив объектов ShortOrderInfo.
+*Body*: Массив объектов OrderHistoryItem.
 
 Объекты будут отсортированы в обратном хронологическом порядке.
 
-h3. ShortOrderInfo
+h3. OrderHistoryItem
 
 |_.Name|_.Type|_.Required|_.Description|
 |id|number|true|Идентификатор заказа|
