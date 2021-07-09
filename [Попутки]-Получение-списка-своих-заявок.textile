@@ -22,3 +22,4 @@ h2. object ClientTicket
 |desiredDateTime|string [[LocalDateTime|Форматы-даты-и-времени#localdatetime]]|mandatory|Время отправления|
 |cost|number|mandatory|Цена поездки|
 |comment|string|optional|Комментарий; максимум 500 символов|
+|tags|string TicketTags|optional|Теги, перечисленные через запятую. Пример: "Cargo,Passenger,Package"|
