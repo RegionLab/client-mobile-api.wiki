@@ -30,6 +30,7 @@ h2. object DriverTicket
 |cost|number|mandatory|Цена поездки|
 |comment|string|optional|Комментарий; максимум 500 символов|
 |car|object CarInfo|mandatory|Информация об автомобиле|
+|tags|string TicketTags|optional|Теги, перечисленные через запятую. Пример: "Cargo,Passenger,Package"|
 
 h3. object DriverInfo
 
