@@ -14,6 +14,7 @@ h3. Параметры
 |originId|number|optional|ID адреса отправки (для фильтрации)|
 |destinationId|number|optional|ID адреса назначения (для фильтрации)|
 |desiredDateTime|string [[LocalDateTime|Форматы-даты-и-времени#localdatetime]]|optional|Время выезда (для фильтрации)|
+|tags|string TicketTags|optional|Теги, перечисленные через запятую. Пример: "Cargo,Passenger,Package"|
 
 
 h2. Ответ
