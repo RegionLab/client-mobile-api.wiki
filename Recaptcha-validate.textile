@@ -1,0 +1,18 @@
+|*Метод*|POST|
+|*Путь*|/api/client/mobile/1.0/registration/recaptcha/validate|
+|*Заголовки*|Hive-Profile, X-Hive-GPS-Position|
+|*Тело* (JSON)|object Params|
+
+h3. object Params
+
+|token|string|mandatory|Токен капчи, полученный от Google|
+
+----
+
+h2. Ответ
+
+|*Тело* (JSON)|object Result|
+
+h3. object Result
+
+|isValidate|boolean|mandatory|True - каптча пройдена; False - каптча не пройдена|
