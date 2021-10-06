@@ -37,6 +37,7 @@ h2. Ответ
 h3. object Submitted
 
 |id|number|mandatory|Временный идентификатор клиента|
+|key|string|optional|Site-Key для получения токена|
 
 ----
 
