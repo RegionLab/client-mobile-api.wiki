@@ -1,4 +1,4 @@
-*Метод*: GET
+*Метод*: POST
 *URI*: /api/client/mobile/1.0/registration/confirm
 
 h3. URI parameters
