@@ -15,4 +15,4 @@ h2. Ответ
 
 h3. object Result
 
-|isValidate|boolean|mandatory|True - каптча пройдена; False - каптча не пройдена|
+|isValidated|boolean|mandatory|True - каптча пройдена; False - каптча не пройдена|
