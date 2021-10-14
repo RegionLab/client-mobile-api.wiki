@@ -37,7 +37,12 @@ h2. Ответ
 h3. object Submitted
 
 |id|number|mandatory|Временный идентификатор клиента|
-|key|string|optional|Site-Key для получения капчи|
+|siteKey|object SiteKey|optional|Site-Key для получения капчи|
+
+h3. object SiteKey
+
+|android|string|mandatory|Ключ для reCAPTCHA v2 Android|
+|webView|string|mandatory|Ключ для reCAPTCHA v2 WebView|
 
 ----
 
