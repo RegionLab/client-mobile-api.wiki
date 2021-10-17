@@ -6,7 +6,7 @@
 h3. object Params
 
 |token|string|mandatory|Токен капчи, полученный от Google|
-|type|string|mandatory|Тип/Версия каптчи ("Android"/"WebView")|
+|type|string|mandatory|Тип/Версия капчи ("Android"/"WebView")|
 
 ----
 
@@ -16,4 +16,4 @@ h2. Ответ
 
 h3. object Result
 
-|isValidated|boolean|mandatory|True - каптча пройдена; False - каптча не пройдена|
+|isValidated|boolean|mandatory|True - каптча пройдена; False - капча не пройдена|
