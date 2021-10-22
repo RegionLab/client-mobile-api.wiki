@@ -17,4 +17,11 @@ h2. Ответ
 
 h3. object Result
 
-|success|boolean|mandatory|True - каптча пройдена; False - капча не пройдена|
+|success|boolean|mandatory|true - каптча пройдена|
+
+----
+
+h2. Коды ошибок
+
+|*Code*|*Description|
+|-10034|Invalid reCAPTCHA validation.|
