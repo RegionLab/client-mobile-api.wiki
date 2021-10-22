@@ -13,11 +13,7 @@ h3. object Params
 
 h2. Ответ
 
-|*Тело* (JSON)|object Result|
-
-h3. object Result
-
-|success|boolean|mandatory|true - каптча пройдена|
+|*Тело* (JSON)|status code 200|
 
 ----
 
