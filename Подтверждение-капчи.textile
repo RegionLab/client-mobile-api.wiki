@@ -23,5 +23,5 @@ h3. object Result
 
 h2. Коды ошибок
 
-|*Code*|*Description|
+|*Code*|*Description*|
 |-10034|Invalid reCAPTCHA validation.|
