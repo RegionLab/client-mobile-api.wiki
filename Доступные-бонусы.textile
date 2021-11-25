@@ -6,10 +6,10 @@ h2. Запрос
 
 *Метод*: GET
 *URI*: /api/client/mobile/2.1/bonuses
-*Params*: 
+*Query params*: 
 
-|name|type|required|description|
-|tariffId|number|optional|Идентификатор тарифа.|
+|name|required|description|
+|tariffId|optional|Идентификатор тарифа.|
 
 Важно наличие заголовка @X-Hive-GPS-Position@ в запросе для точного определения службы такси, обслуживающей регион клиента.
 
