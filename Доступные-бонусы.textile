@@ -9,7 +9,7 @@ h2. Запрос
 *Query params*: 
 
 |name|required|description|
-|tariffId|optional|Идентификатор тарифа.|
+|tariffId|false|Идентификатор тарифа.|
 
 Важно наличие заголовка @X-Hive-GPS-Position@ в запросе для точного определения службы такси, обслуживающей регион клиента.
 
