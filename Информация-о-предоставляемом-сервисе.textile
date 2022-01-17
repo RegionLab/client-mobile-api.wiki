@@ -1,14 +1,14 @@
 h2. Запрос
 
-*Метод*: POST
-*URI*: /api/client/mobile/1.1/service
-*Content-Type*: application/json; charset=utf-8
-*Body*: object Params.
+|Метод|@POST@|
+|URI|@/api/client/mobile/1.1/service@|
+|Content-Type|application/json; charset=utf-8|
+|Body|"object Params":#object-Params|
 
 h3. object Params
 
-|paymentMethod|[[object PaymentMethod|Способы-оплаты#object-paymentmethod]]|optional|Способ оплаты|
-|prevServiceId|string|optional|Идентификатор сервиса из предыдущего запроса|
+|@paymentMethod@|[[object PaymentMethod|Способы-оплаты#object-paymentmethod]]?|Способ оплаты|
+|@prevServiceId@|string?|Идентификатор сервиса из предыдущего запроса|
 
 h3. Примечание
 
@@ -18,93 +18,101 @@ h3. Примечание
 
 h2. Ответ
 
-*Content-Type*: application/json; charset=utf-8
-*Body*: object Service.
+|Content-Type|application/json; charset=utf-8|
+|Body|"object Service":#object-Service|
 
 h3. object Service
 
-|kind|string ServiceKind|mandatory|Тип объекта сервиса|
-|serviceId|string|mandatory, if kind=@service@/@stub@|Идентификатор сервиса|
-|settings|object Settings|mandatory, if kind=@service@/@stub@|Настройки приложения|
-|tariffs|array object Tariff|mandatory, if kind=@service@|Список тарифов|
-|location|[[object GpsPosition|Адресные-объекты#object-gpsposition]]|optional, if kind=@service@|Координаты региона, в котором предоставляется сервис|
-|message|string|mandatory, if kind=@stub@|Сообщение о недоступности сервиса|
-|lptype|string|mandatory, if kind=@service@|[[Тип доступной программы лояльности|https://github.com/HIVETAXI/client-mobile-api/wiki/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0-%D0%BB%D0%BE%D1%8F%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8#%D0%A2%D0%B8%D0%BF%D1%8B-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC-%D0%BB%D0%BE%D1%8F%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8]]|
+|_.name|_.kind|_.type|_.description|
+|@kind@|@service@ @stub@ @same@|"string ServiceKind":#string-ServiceKind|Тип объекта сервиса|
+|@serviceId@|@service@ @stub@|string|Идентификатор сервиса|
+|@settings@|@service@ @stub@|"object Settings":#object-Settings?|Настройки приложения|
+|@tariffs@|@service@|"object Tariff":#object-Tariff[]|Список тарифов|
+|@location@|@service@|[[object GpsPosition|Адресные-объекты#object-gpsposition]]?|Координаты региона, в котором предоставляется сервис|
+|@lptype@|@service@|[[string LoyaltyProgramType|Программа-лояльности#Типы-программ-лояльности]]|Тип доступной программы лояльности|
+|@message@|@stub@|string|Сообщение о недоступности сервиса|
 
 h3. string ServiceKind
 
-|service|Настройки сервиса|
-|stub|Заглушка|
-|same|Информация не изменилась|
+|@service@|Настройки сервиса|
+|@stub@|Заглушка|
+|@same@|Информация не изменилась|
 
 h3. object Tariff
 
-|id|number|mandatory|Идентификатор тарифа|
-|name|string|mandatory|Наименование тарифа|
-|icon|string|optional|Идентификатор иконки|
-|description|string|optional|Описание|
-|options|array object Option|mandatory|Список опций|
-|minCost|number|mandatory|Минимальная стоимость заказа|
-|costChangeAllowed|boolean|mandatory|Разрешено ли изменение стоимости заказа|
-|costChangeStep|number|optional|Шаг изменения стоимости|
-|hint|string|optional|Подсказка|
-|showEstimation|boolean|optional|Показывать предрассчет|
+|@id@|number|Идентификатор тарифа|
+|@name@|string|Наименование тарифа|
+|@icon@|string?|Идентификатор иконки|
+|@description@|string?|Описание|
+|@options@|"object Option":#object-Option[]|Список опций|
+|@minCost@|number|Минимальная стоимость заказа|
+|@costChangeAllowed@|boolean|Разрешено ли изменение стоимости заказа|
+|@costChangeStep@|number?|Шаг изменения стоимости|
+|@hint@|string?|Подсказка|
+|@showEstimation@|boolean|Показывать предрассчет|
 
 h3. object Option
 
-|id|number|mandatory|Идентификатор опции|
-|name|string|mandatory|Наименование опции|
-|type|string OptionValueType|mandatory|Тип стоимости|
-|value|number|mandatory|Стоимость опции|
-|mandatory|boolean|mandatory|Должна ли опция быть включенной по-умолчанию|
+|@id@|number|Идентификатор опции|
+|@name@|string|Наименование опции|
+|@type@|"string OptionValueType":#string-OptionValueType|Тип стоимости|
+|@value@|number|Стоимость опции|
+|@mandatory@|boolean|Должна ли опция быть включенной по-умолчанию|
 
 h3. string OptionValueType
 
-|fixed|Фиксированная стоимость|
-|percent|Процент от стоимости заказа|
+|@fixed@|Фиксированная стоимость|
+|@percent@|Процент от стоимости заказа|
 
 h3. object Settings
 
-|cardPaymentAllowed|boolean|mandatory|Доступна ли оплата по банковской карте|
-|dispatcherCall|object DispatcherCall|mandatory|Параметры для связи с диспетчерской|
-|mainInterface|string MainInterfaceMode|mandatory|Режим отображения главного интерфейса|
-|geocoding|array string GeocodingService|optional|Сервисы геокодинга|
-|currency|object Currency|mandatory|Валюта|
-|maps|array string MapSource|mandatory|Типы отображаемой карты|
-|averageSpeed|number|mandatory|Средняя скорость|
-|destinationRequired|boolean|mandatory|Конечный адрес обязателен|
+|@cardPaymentAllowed@|boolean|Доступна ли оплата по банковской карте|
+|@dispatcherCall@|"object DispatcherCall":#object-DispatcherCall|Параметры для связи с диспетчерской|
+|@mainInterface@|"string MainInterfaceMode":#string-MainInterfaceMode|Режим отображения главного интерфейса|
+|@geocoding@|"string GeocodingService":#string-GeocodingService[]?|Сервисы геокодинга|
+|@currency@|"object Currency":#object-Currency|Валюта|
+|@maps@|"string MapSource":#string-MapSource[]|Типы отображаемой карты|
+|@averageSpeed@|number|Средняя скорость|
+|@averageSpeedOutOfTown@|number|Средняя скорость за городом|
+|@destinationRequired@|boolean|Конечный адрес обязателен|
+|@geocodingDelay@|"object GeocodingDelay":#object-GeocodingDelay|Задержки между вводом и отправкой [[запроса геокодинга|Геокодинг]]|
 
 h3. string MainInterfaceMode
 
-|simple|Простой|
-|advanced|Сложный|
-|simple-advanced|Сначала простой|
-|advanced-simple|Сначала сложный|
+|@simple@|Простой|
+|@advanced@|Сложный|
+|@simple-advanced@|Сначала простой|
+|@advanced-simple@|Сначала сложный|
 
 h3. string GeocodingService
 
-|google|Google|
-|yandex|Yandex|
-|osm|OpenStreetMap|
+|@google@|Google|
+|@yandex@|Yandex|
+|@osm@|OpenStreetMap|
 
 h3. string MapSource
 
-|google|Google|
-|yandex|Yandex|
-|osm|OpenStreetMap|
+|@google@|Google|
+|@yandex@|Yandex|
+|@osm@|OpenStreetMap|
 
 h3. object Currency
 
-|code|string|mandatory|Код валюты|
-|sign|string|mandatory|Символ|
+|@code@|string|Код валюты|
+|@sign@|string|Символ|
 
 h3. object DispatcherCall
 
-|allow|string AllowCall|mandatory|Можно ли звонить диспетчеру и как|
-|number|string|optional|Телефон диспетчерской|
+|@allow@|"string AllowCall":#string-AllowCall|Можно ли звонить диспетчеру и как|
+|@numbe@r|string?|Телефон диспетчерской|
 
 h3. string AllowCall
 
-|direct|Можно позвонить в диспетчерскую напрямую|
-|via server|Можно заказать связь через сервер|
-|no|Связаться с диспетчером нельзя|
+|@direct@|Можно позвонить в диспетчерскую напрямую|
+|@via server@|Можно заказать связь через сервер|
+|@no@|Связаться с диспетчером нельзя|
+
+h3. object GeocodingDelay
+
+|@twoChars@|[[string Duration|Форматы-даты-и-времени#duration]]|Когда введено 2 символа|
+|@threeAndMoreChars@|[[string Duration|Форматы-даты-и-времени#duration]]|Когда введено 3 и более символов|
