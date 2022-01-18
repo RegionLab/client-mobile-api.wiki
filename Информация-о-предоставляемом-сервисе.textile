@@ -26,7 +26,7 @@ h3. object Service
 |_.name|_.kind|_.type|_.description|
 |@kind@|@service@ @stub@ @same@|"string ServiceKind":#string-ServiceKind|Тип объекта сервиса|
 |@serviceId@|@service@ @stub@|string|Идентификатор сервиса|
-|@settings@|@service@ @stub@|"object Settings":#object-Settings?|Настройки приложения|
+|@settings@|@service@ @stub@|"object Settings":#object-Settings|Настройки приложения|
 |@tariffs@|@service@|"object Tariff":#object-Tariff[]|Список тарифов|
 |@location@|@service@|[[object GpsPosition|Адресные-объекты#object-gpsposition]]?|Координаты региона, в котором предоставляется сервис|
 |@lptype@|@service@|[[string LoyaltyProgramType|Программа-лояльности#Типы-программ-лояльности]]|Тип доступной программы лояльности|
