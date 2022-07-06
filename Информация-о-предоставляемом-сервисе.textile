@@ -1,7 +1,7 @@
 h2. Запрос
 
 |Метод|@POST@|
-|URI|@/api/client/mobile/1.1/service@|
+|URI|@/api/client/mobile/2.0/service@|
 |Content-Type|application/json; charset=utf-8|
 |Body|"object Params":#object-Params|
 
