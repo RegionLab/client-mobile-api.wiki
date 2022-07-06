@@ -1,7 +1,7 @@
 h2. HTTP-запрос
 
 |*Метод*|GET|
-|*Путь*|/api/client/mobile/1.0/payment-methods|
+|*Путь*|/api/client/mobile/2.0/payment-methods|
 |*Заголовки*|@X-Hive-GPS-Position@: @{latitude} {longitude}@, где {latitude} {longitude} - широта и долгота соответственно - координаты устройства или первой точки маршрута. Используется для определения службы такси.|
 
 ----
@@ -14,7 +14,7 @@ h2. HTTP-ответ
 h3. object PaymentMethod
 
 |kind|string PaymentMethodKind|mandatory|Вид способа оплаты|
-|id|number|optional|Идентификатор|
+|id|string|optional|Идентификатор|
 |name|string|optional|Наименование|
 |enoughMoney|boolean|optional|Достаточно ли денег на счету|
 
