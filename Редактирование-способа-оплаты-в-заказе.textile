@@ -5,7 +5,7 @@
 h2. Запрос
 
 *Метод*: POST
-*URI*: /api/client/mobile/1.0/orders/{id}/payment-method, где {id} - идентификатор заказа.
+*URI*: /api/client/mobile/2.0/orders/{id}/payment-method, где {id} - идентификатор заказа.
 *Content-Type*: application/json; charset=utf-8
 *Body*: object Params
 
