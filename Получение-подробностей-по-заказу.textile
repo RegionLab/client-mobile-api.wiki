@@ -5,7 +5,7 @@
 h2. Запрос
 
 *Метод*: GET
-*URI*: /api/client/mobile/2.5/orders/{id}
+*URI*: /api/client/mobile/2.6/orders/{id}
 
 где {id} - идентификатор заказа.
 
