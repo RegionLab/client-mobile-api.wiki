@@ -104,7 +104,7 @@ h3. object Currency
 h3. object DispatcherCall
 
 |@allow@|"string AllowCall":#string-AllowCall|Можно ли звонить диспетчеру и как|
-|@numbe@r|string?|Телефон диспетчерской|
+|@number@|string?|Телефон диспетчерской|
 
 h3. string AllowCall
 
