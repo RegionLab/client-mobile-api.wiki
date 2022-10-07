@@ -6,6 +6,10 @@ h2. Запрос
 h3. Параметры
 
 |query|string|mandatory|Строка поиска|
+|lat|number|optional|Широта|
+|lon|number|optional|Долгота|
+
+lat, lon нужны указывают в каком городе нужно искать
 
 ----
 
