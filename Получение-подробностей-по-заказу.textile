@@ -35,7 +35,7 @@ h3. OrderInfo
 |costChangeStep|number|false|Шаг изменения стоимости (связан с costChangeAllowed)|
 |isComing|boolean|false|Уведомил ли клиент о том, что выходит|
 |paidWaitingStartsAt|string [[LocalDateTime|Форматы-даты-и-времени#localdatetime]]|Время начала платного ожидания. Указывается для заказов в статусе - 3 (водитель ожидает клиента)|
-|driverArriveMinutes|number|false|Количество минут до прибытия водитель на адрес подачи (только для статуса 2)|
+|driverArriveMinutes|number|false|Количество минут до прибытия водителя на адрес подачи (только для статуса 2)|
 
 Статусы:
 1 - Создан
