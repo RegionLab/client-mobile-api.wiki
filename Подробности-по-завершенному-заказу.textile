@@ -4,8 +4,8 @@
 
 h2. Запрос
 
-|*Метод*|GET|
-|*Путь*|/api/client/mobile/1.0/orders/{id}/finished, где {id} - идентификатор заказа|
+|*Метод*|@GET@|
+|*Путь*|@/api/client/mobile/1.0/orders/{id}/finished@, где {id} - идентификатор заказа|
 
 ----
 
@@ -15,15 +15,16 @@ h2. Ответ
 
 h3. object Result
 
-|completionDate|[[string LocalDateTime|Форматы-даты-и-времени#localdatetime]]|mandatory|Дата завершения заказа|
-|route|array [[object ClientAddress|Адресные-объекты#object-clientaddress]]|mandatory|Маршрут заказа|
-|comment|string|optional|Комментарий к заказу|
-|check|array object ResultCheckItem|mandatory|Позиции чека|
-|total|number|mandatory|Итого|
-|usedBonuses|number|mandatory|Количество бонусов, использованных в качестве оплаты|
-|toPay|number|mandatory|К оплате|
+|@completionDate@|[[string LocalDateTime|Форматы-даты-и-времени#localdatetime]]|mandatory|Дата завершения заказа|
+|@route@|array [[object ClientAddress|Адресные-объекты#object-clientaddress]]|mandatory|Маршрут заказа|
+|@comment@|string|optional|Комментарий к заказу|
+|@check@|array object ResultCheckItem|mandatory|Позиции чека|
+|@total@|number|mandatory|Итого|
+|@usedBonuses@|number|mandatory|Количество бонусов, использованных в качестве оплаты|
+|@toPay@|number|mandatory|К оплате|
+|@paymentMethod@|[[object PaymentMethod|Способы-оплаты#object-paymentmethod]]| mandatory |Способ оплаты|
 
 h3. object ResultCheckItem
 
-|title|string|mandatory|Наименование|
-|cost|number|mandatory|Стоимость|
+|@title@|string|mandatory|Наименование|
+|@cost@|number|mandatory|Стоимость|
