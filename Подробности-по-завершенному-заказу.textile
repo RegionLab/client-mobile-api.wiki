@@ -23,6 +23,7 @@ h3. object Result
 |@usedBonuses@|number|mandatory|Количество бонусов, использованных в качестве оплаты|
 |@toPay@|number|mandatory|К оплате|
 |@paymentMethod@|[[object PaymentMethod|Способы-оплаты#object-paymentmethod]]| mandatory |Способ оплаты|
+|@receiptQRCodeURL@|string|optional|Ссылка на чек с QR кодом|
 
 h3. object ResultCheckItem
 
