@@ -1,10 +1,15 @@
 *Метод*: POST
 *URI*: /api/client/mobile/1.0/registration/confirm
 
-h3. URI parameters
+|*Метод*|POST|
+|*Путь*|/api/client/mobile/1.0/registration/confirm |
+|*Заголовки*|Hive-Profile|
+|*Тело* (JSON)|object ConfirmRequest|
+
+h3. object ConfirmRequest
 
 |_.Name|_.Type|_.Required|_.Description|
-|id|number|true|Идентификатор, полученный при регистрации клиента|
+|sessionId|number|true|Идентификатор, полученный при регистрации клиента|
 |code|string|true|Код подтверждения|
 
 ----
